@@ -41,10 +41,30 @@
             case 10: document.write('hello'); break;
         }
 
-        //loop 
-        for (var i = 0; i < 10; i++) {
+        //for loop entry control loop
+        for (var i = 0; i < 5; i++) {
+            if (i == 6) {
+                // continue;
+                break;
+            }
             document.write(i + '<button> submit </button> <br>');
         }
+
+        //while loop entry control loop
+        var i = 0;
+        while (i < 5) {
+            document.write(i + '<button> submit </button> <br>');
+            i++;
+        }
+
+        // do while loop exit control 
+
+        var i = 0;
+        do {
+            document.write(i + '<button> submit </button> <br>');
+            i++;
+        } while (i < 5)
+
 
     </script>
 </body>
